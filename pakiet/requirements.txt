@@ -1,0 +1,4 @@
+jupyterlab==4.6.4
+matplotlib==3.10.8
+oracledb==26.0.1
+pandas==2.3.3

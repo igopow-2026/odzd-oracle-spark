@@ -1,0 +1,18 @@
+# Materiały z zajęć i lokalna paczka do przekazania
+/*.docx
+/*.pdf
+/*.zip
+
+# Pliki lokalne i wyniki eksperymentów
+/pakiet/wyniki/
+.env
+.env.*
+!.env.example
+.vscode/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.jar
+*.tar
+*.tar.gz
