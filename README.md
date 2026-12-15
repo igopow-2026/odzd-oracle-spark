@@ -13,7 +13,5 @@ W [notatniku](pakiet/PROJEKT_ODZD.ipynb) najpierw sprawdź trzy raporty na prób
 Wyniki znajdziesz w `pakiet/wyniki/`. Przekaż zespołowi wykonany notatnik, pełny folder jednej serii i opis środowiska. Git pomija lokalny folder wyników.
 
 ## Materiały zespołu
-
-- [Podział pracy](PODZIAL_PRACY.md)
 - [Opis projektu, metodyka i lista elementów sprawozdania](pakiet/OPIS_PROJEKTU.md)
 - [Schemat Oracle](pakiet/sql/schemat.sql), [generator danych](pakiet/dane.py) i [raporty obu wariantów](pakiet/raporty.py)
